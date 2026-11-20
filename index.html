@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="陳㝢暄｜國立中央大學企業管理研究所｜專案管理、商業分析與資料應用">
+  <title>陳㝢暄 Yu Xuan Chen｜個人履歷</title>
+  <style>
+    :root{
+      --navy:#18324a;--blue:#315e7d;--slate:#526575;--ink:#20303d;
+      --muted:#6f7f8c;--line:#dfe6eb;--paper:#fff;--soft:#f5f8fa;
+      --accent:#b56a47;--shadow:0 18px 50px rgba(24,50,74,.09);
+    }
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.75}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+    nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(12px);border-bottom:1px solid rgba(223,230,235,.8)}
+    .nav-inner{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;color:var(--navy);letter-spacing:.04em}.menu{display:flex;gap:24px;font-size:14px;color:var(--slate)}.menu a:hover{color:var(--accent)}
+    .hero{min-height:650px;display:flex;align-items:center;background:linear-gradient(135deg,#f7fafc 0%,#edf3f6 100%);border-bottom:1px solid var(--line)}
+    .hero-grid{display:grid;grid-template-columns:1.45fr .75fr;gap:70px;align-items:center;padding:90px 0}
+    .eyebrow{font-size:13px;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase;margin-bottom:18px}
+    h1{font-size:clamp(42px,7vw,72px);line-height:1.05;margin:0;color:var(--navy);letter-spacing:-.04em}.en-name{display:block;font-size:.34em;letter-spacing:.13em;margin-top:15px;color:var(--blue);font-weight:700}
+    .headline{font-size:clamp(22px,3vw,31px);line-height:1.45;margin:34px 0 18px;color:var(--ink);font-weight:700}.intro{max-width:700px;color:var(--slate);font-size:17px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.contact-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}.contact-chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--navy);font-size:14px;font-weight:700}.contact-chip:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}.btn{padding:12px 19px;border-radius:8px;font-weight:700;font-size:14px;border:1px solid var(--navy);transition:.2s}.btn.primary{background:var(--navy);color:white}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(24,50,74,.14)}
+    .profile-card{background:white;border:1px solid var(--line);border-radius:18px;padding:30px;box-shadow:var(--shadow)}.profile-card h3{margin:0 0 18px;color:var(--navy)}.fact{padding:14px 0;border-bottom:1px solid var(--line)}.fact:last-child{border:0}.fact small{display:block;color:var(--muted);font-size:12px;letter-spacing:.08em}.fact strong{font-size:15px}
+    section{padding:90px 0}.section-head{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-bottom:45px}.section-kicker{color:var(--accent);font-size:13px;font-weight:800;letter-spacing:.13em}.section-title{font-size:34px;line-height:1.3;margin:0;color:var(--navy)}.section-lead{color:var(--slate);max-width:760px;margin:12px 0 0}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:55px}.edu-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.edu-card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:25px}.edu-card .degree{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.08em}.edu-card h3{color:var(--navy);margin:10px 0 5px;font-size:21px}.edu-card p{margin:0;color:var(--muted);font-size:14px}.statement{font-size:20px;line-height:1.85;margin:0}.principles{display:grid;gap:14px}.principle{border-left:3px solid var(--accent);padding:8px 0 8px 18px}.principle b{display:block;color:var(--navy)}.principle span{color:var(--muted);font-size:14px}
+    .soft{background:var(--soft)}.skill-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.skill{background:white;border:1px solid var(--line);border-radius:14px;padding:24px;min-height:190px}.skill .num{font-size:12px;color:var(--accent);font-weight:800}.skill h3{color:var(--navy);margin:30px 0 10px;font-size:22px}.skill p{margin:0;color:var(--muted);font-size:14px}.learning-note{margin-top:20px;color:var(--muted);font-size:13px}
+    .timeline{position:relative;margin-left:10px}.timeline:before{content:"";position:absolute;left:8px;top:8px;bottom:8px;width:1px;background:var(--line)}.job{position:relative;padding:0 0 42px 45px}.job:last-child{padding-bottom:0}.job:before{content:"";position:absolute;left:1px;top:8px;width:15px;height:15px;border-radius:50%;background:white;border:3px solid var(--accent)}.date{font-size:13px;color:var(--accent);font-weight:800}.job h3{font-size:22px;margin:4px 0;color:var(--navy)}.job .org{color:var(--slate);font-weight:700}.job p{color:var(--muted);margin:10px 0 0;max-width:760px}
+    .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{border:1px solid var(--line);border-radius:14px;padding:26px;background:white}.project-tag{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.08em}.project h3{font-size:20px;color:var(--navy);line-height:1.4}.project p{color:var(--muted);font-size:14px}.project ul{padding-left:20px;color:var(--slate);font-size:14px}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert{padding:17px 20px;border:1px solid var(--line);border-radius:10px;background:white;font-weight:700;color:var(--navy)}
+    .contact{background:var(--navy);color:white}.contact-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:end}.contact h2{font-size:40px;margin:0 0 14px}.contact p{color:#c9d5de;max-width:650px}.contact .actions .btn{border-color:#fff;color:#fff}.contact .actions .primary{background:#fff;color:var(--navy)}.contact-meta{text-align:right;color:#c9d5de;font-size:14px}.contact-meta a{color:#fff;text-decoration:underline;text-underline-offset:4px}.contact-meta a:hover{color:#f2c9b5}
+    footer{background:#102638;color:#b9c8d2;text-align:center;padding:22px;font-size:13px}
+    @media(max-width:850px){.menu{display:none}.hero-grid,.section-head,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-grid{gap:35px}.skill-grid{grid-template-columns:repeat(2,1fr)}.edu-grid{grid-template-columns:1fr}.project-grid,.cert-grid{grid-template-columns:1fr}.section-head{gap:8px}.contact-meta{text-align:left}}
+    @media(max-width:520px){.wrap{width:min(100% - 28px,1100px)}.skill-grid{grid-template-columns:1fr}.hero{min-height:auto}.hero-grid{padding:65px 0}.actions{flex-direction:column}.btn{text-align:center}}
+  </style>
+</head>
+<body>
+<nav><div class="wrap nav-inner"><a class="brand" href="#top">YX CHEN</a><div class="menu"><a href="#about">關於我</a><a href="#education">學歷</a><a href="#skills">學習方向</a><a href="#experience">經歷</a><a href="#projects">專案</a><a href="mailto:wces9740304@gmail.com">Email</a></div></div></nav>
+<main id="top">
+  <header class="hero"><div class="wrap hero-grid">
+    <div><div class="eyebrow">Business × Data × Execution</div><h1>陳㝢暄<span class="en-name">YU XUAN CHEN</span></h1>
+      <div class="headline">從商業問題出發，逐步建立資料分析與專案執行能力。</div>
+      <p class="intro">國立中央大學企業管理研究所碩士生。具備多元產業實務、金融證照與團隊專案經驗，目前透過 SAP BW、GA4、SQL 與 Tableau，持續補強商業智慧與資料應用能力。</p>
+      <div class="actions"><a class="btn primary" href="mailto:wces9740304@gmail.com">✉ wces9740304@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/yx-chen-240982285/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="btn" href="Yu_Xuan_Chen_Resume.pdf" target="_blank" rel="noopener noreferrer" title="開啟履歷 PDF">履歷 PDF</a><a class="btn" href="#projects">查看經歷與專案</a></div>
+    </div>
+    <aside class="profile-card"><h3>Profile</h3><div class="fact"><small>CURRENT</small><strong>國立中央大學 企業管理研究所</strong></div><div class="fact"><small>INTERESTS</small><strong>專案管理・商業分析・數位轉型</strong></div><div class="fact"><small>LEARNING</small><strong>SAP BW・GA4・SQL・Tableau</strong></div><div class="fact"><small>LANGUAGE</small><strong>TOEIC 830</strong></div><div class="fact"><small>EMAIL</small><strong><a href="mailto:wces9740304@gmail.com">wces9740304@gmail.com</a></strong></div></aside>
+  </div></header>
+
+  <section id="about"><div class="wrap"><div class="section-head"><div class="section-kicker">01 / ABOUT</div><div><h2 class="section-title">不把工具寫成專家標籤，而是呈現正在形成的能力組合。</h2></div></div>
+    <div class="about-grid"><p class="statement">我的背景橫跨企業管理、金融基礎與第一線服務經驗。研究所階段，我希望把過去對商業現場的觀察，轉化為更有結構的問題分析與專案執行能力，並學習運用資料工具支援決策。</p><div class="principles"><div class="principle"><b>商業理解</b><span>從需求、流程與利害關係人角度理解問題。</span></div><div class="principle"><b>執行與協作</b><span>曾參與多元工作現場與團隊專案，重視溝通與落地。</span></div><div class="principle"><b>持續學習</b><span>以實作累積 SAP BW、GA4、SQL 與 Tableau 能力。</span></div></div></div>
+  </div></section>
+
+  <section id="education" class="soft"><div class="wrap"><div class="section-head"><div class="section-kicker">02 / EDUCATION</div><div><h2 class="section-title">教育背景</h2><p class="section-lead">從企業管理基礎延伸至研究所階段的商業分析、專案管理與資料應用。</p></div></div><div class="edu-grid"><article class="edu-card"><span class="degree">MASTER'S DEGREE · 2026 – PRESENT</span><h3>國立中央大學</h3><p>企業管理研究所</p></article><article class="edu-card"><span class="degree">BACHELOR'S DEGREE · 2022 – 2026</span><h3>國立中正大學</h3><p>企業管理學系</p></article></div></div></section>
+
+  <section id="skills"><div class="wrap"><div class="section-head"><div class="section-kicker">03 / LEARNING</div><div><h2 class="section-title">目前學習中的資料與商業智慧工具</h2><p class="section-lead">以下以「學習與實作中」呈現，避免把尚未具備專案成果的工具包裝為熟練專長。</p></div></div>
+    <div class="skill-grid"><article class="skill"><span class="num">01</span><h3>SAP BW</h3><p>企業資料倉儲、資料流程與商業智慧架構的基礎學習。</p></article><article class="skill"><span class="num">02</span><h3>GA4</h3><p>數位行為衡量、事件追蹤與網站成效分析的基礎應用。</p></article><article class="skill"><span class="num">03</span><h3>SQL</h3><p>資料查詢、篩選、彙整與商業問題拆解的基礎訓練。</p></article><article class="skill"><span class="num">04</span><h3>Tableau</h3><p>資料視覺化、儀表板設計與洞察表達的基礎實作。</p></article></div>
+   
+  </div></section>
+
+  <section id="experience"><div class="wrap"><div class="section-head"><div class="section-kicker">04 / EXPERIENCE</div><div><h2 class="section-title">從不同場域累積責任感、溝通與營運理解</h2></div></div>
+    <div class="timeline"><article class="job"><div class="date">2026.05 – 2026.09</div><h3>會計相關工作</h3><div class="org">山富旅遊</div><p>接觸企業日常帳務與作業流程，累積資料核對、細節管理與跨部門溝通經驗。</p></article><article class="job"><div class="date">2025.02</div><h3>民宿營運與房客活動</h3><div class="org">台南打工換宿</div><p>參與房務與住客互動，協助活動安排，在現場需求變動下維持服務品質。</p></article><article class="job"><div class="date">2024.07</div><h3>餐飲外場服務</h3><div class="org">小琉球餐廳打工換宿</div><p>在高流量服務情境中進行顧客接待、現場協作與問題處理。</p></article><article class="job"><div class="date">2023.07 – 2023.09</div><h3>保險經紀人實習</h3><div class="org">金融服務實務</div><p>理解金融服務與客戶需求溝通，也促使我思考進一步進修與建立跨領域能力。</p></article><article class="job"><div class="date">2022.07 – 2022.08</div><h3>房地產開發資料協作</h3><div class="org">地圖劃界與資料查詢</div><p>協助區域資料整理與查詢，建立以資訊支持前期判斷的工作經驗。</p></article></div>
+  </div></section>
+
+  <section id="projects" class="soft"><div class="wrap"><div class="section-head"><div class="section-kicker">05 / PROJECTS</div><div><h2 class="section-title">從議題發想到商業應用的學習專案</h2></div></div>
+    <div class="project-grid"><article class="project"><span class="project-tag">SOCIAL INNOVATION</span><h3>犬貓陪故計畫</h3><p>以流浪動物收容與獨居長者社交孤立為出發點，發想兼顧雙方需求的服務方案。</p><ul><li>問題定義與需求思考</li><li>方案發想與團隊討論</li><li>社會價值與可行性表達</li></ul></article><article class="project"><span class="project-tag">DIGITAL CONCEPT</span><h3>寵物醫療病例整合平台</h3><p>針對寵物醫療資訊分散問題，提出病例整合平台概念並將構想轉化為網頁雛形。</p><ul><li>使用情境與平台構想</li><li>資訊整合需求梳理</li><li>網頁概念呈現</li></ul></article><article class="project"><span class="project-tag">PRICING ANALYSIS</span><h3>鳳梨酥品牌定價分析</h3><p>運用經濟學產品定價模型，分析國內品牌的價格組合，把課堂工具連結至商業情境。</p><ul><li>定價模型應用</li><li>價格組合比較</li><li>課堂理論與案例連結</li></ul></article></div>
+  </div></section>
+
+  <section><div class="wrap"><div class="section-head"><div class="section-kicker">06 / CREDENTIALS</div><div><h2 class="section-title">語言與金融基礎</h2></div></div><div class="cert-grid"><div class="cert">TOEIC 830</div><div class="cert">金融市場常識與職業道德</div><div class="cert">證券商業務員</div><div class="cert">期貨商業務員</div><div class="cert">信託業業務員</div><div class="cert">壽險證照</div></div></div></section>
+
+  <section id="contact" class="contact"><div class="wrap contact-grid"><div><div class="eyebrow">LET'S CONNECT</div><h2>期待認識重視學習潛力與實際執行的團隊。</h2><p>若有專案管理、商業分析、數位轉型或資料應用相關的實習與合作機會，歡迎透過 Email 或 LinkedIn 聯絡。</p><div class="actions"><a class="btn primary" href="mailto:wces9740304@gmail.com">Email 聯絡</a><a class="btn" href="https://www.linkedin.com/in/yx-chen-240982285/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div><div class="contact-meta"><a href="mailto:wces9740304@gmail.com">wces9740304@gmail.com</a><br><a href="https://www.linkedin.com/in/yx-chen-240982285/" target="_blank" rel="noopener noreferrer">linkedin.com/in/yx-chen-240982285</a><br>New Taipei City, Taiwan</div></div></section>
+</main>
+<footer>© 2026 Yu Xuan Chen. Built to present an honest, evolving professional profile.</footer>
+</body>
+</html>
